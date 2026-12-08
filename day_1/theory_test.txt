@@ -1,0 +1,15 @@
+1.What is Python?
+ANS: Python is an High level prograing language to perform the given instruction by the user to the computer .
+
+2.What is the purpose of the print() function 
+ANS: The purpose of the print() function is to display the information on the screen of the computer .
+whatever the information given inside the print function it will be displayed on the screen. eg print("PYTHON") the output will be python displayed .
+  
+3.Is Python case-sensitive?
+ANS : Python is case sensitive . because it will treat the upercase and the lowercase differentely.
+
+4.What is a Python interpreter?
+ANS: Python interpreter is a process of executing the code line by line not compiling the whole code like other compiling language.
+
+5.What are comments in Python?
+ANS : Comments are used to denote the block of code in 1000 lines. and these comments are represented by hashtag symbol and does not considered as a code which is not executable. 

@@ -1,0 +1,6 @@
+Python is an high level programming language .
+
+It is used to devolep software , assigning task to computers , giving instructions etc can be done by this python programming language.
+
+Python is an interpretor language in which it can execute te code by line by line whereas other language like c and c++ are the compliler language like it execute the whole code at once .  
+
