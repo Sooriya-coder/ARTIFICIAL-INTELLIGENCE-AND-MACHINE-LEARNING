@@ -1,0 +1,8 @@
+Variables and Data Types
+  
+  Variable:
+           it act as an container and used to store data in it . when ever we want access the data inside the variable we can access the variable .
+
+  Data types:
+           data types refers to the what kind of data we are going to process and store into a variable .
+           there are different kind of datatypes such as integer  , string , boolean, float etc.          

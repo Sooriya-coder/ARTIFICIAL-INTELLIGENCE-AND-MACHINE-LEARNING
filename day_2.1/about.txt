@@ -1,0 +1,8 @@
+	input() function	
+2	Type conversion	
+3	Arithmetic operators	
+4	Comparison operators	
+5	Logical operators	
+6	Assignment operators	
+
+these are all the topics im going to learn
