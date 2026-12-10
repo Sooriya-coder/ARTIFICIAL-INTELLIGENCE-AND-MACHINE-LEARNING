@@ -1,0 +1,14 @@
+What are Conditional Statements?
+Imagine you're developing a college admission system.
+
+The system needs to check whether a student has scored at least 50 marks.
+- If marks are 50 or above → Pass.
+- Otherwise → Fail.
+How does Python make this decision?
+
+Using conditional statements.
+
+Python provides three important conditional statements:
+1. if
+2. elif
+3. else
