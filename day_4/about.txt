@@ -1,0 +1,25 @@
+Loops in Python
+
+What is a Loop?
+Imagine you want to print "Hello World" 5 times.
+
+Without a loop, you would write:
+print("Hello World")
+print("Hello World")
+print("Hello World")
+print("Hello World")
+print("Hello World")
+
+
+That's repetitive, right?
+
+Instead, Python provides loops.
+
+A loop allows us to execute a block of code repeatedly without writing the same code again and again.
+Types of loops in Python
+Python mainly has two types of loops:
+1. for loop
+2. while loop
+
+for loop runs based on the range given
+while loop runs based on the conditions given
