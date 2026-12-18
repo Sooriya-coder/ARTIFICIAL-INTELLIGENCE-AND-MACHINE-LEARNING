@@ -1,0 +1,2 @@
+today's concept im going to learn in while loop .
+if for loop it executes based on the given range but in while loop based on the conditions given the code will be executed .
